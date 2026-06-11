@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.41.2 (2026-06-11)
+
+Full Changelog: [v2.41.1...v2.41.2](https://github.com/openai/openai-python/compare/v2.41.1...v2.41.2)
+
+### Build System
+
+* fix release workflow permissions ([#3389](https://github.com/openai/openai-python/issues/3389)) ([a526ee8](https://github.com/openai/openai-python/commit/a526ee813f085318fe3c6923ac3fa10c1cf56420))
+* Use CI environment for examples API key ([#3394](https://github.com/openai/openai-python/issues/3394)) ([d64d811](https://github.com/openai/openai-python/commit/d64d811e82aff724397e32d593e50657fee3f905))
+
 ## 2.41.1 (2026-06-05)
 
 Full Changelog: [v2.41.0...v2.41.1](https://github.com/openai/openai-python/compare/v2.41.0...v2.41.1)
